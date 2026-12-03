@@ -1,0 +1,308 @@
+{
+  "generatedAt": "2026-12-03T11:28:12.498Z",
+  "node": "v24.20.0",
+  "browser": "158.0.4370.45",
+  "database": "isolated in-memory, no private state injection",
+  "results": [
+    {
+      "id": "T16-01",
+      "name": "Favoriting a visited book removes its recent-view entry",
+      "status": "FAIL",
+      "evidence": {
+        "before": 1,
+        "after": 0,
+        "favorites": "My Most Viewed Favorites\nT16 Recent Favorite"
+      },
+      "failure": "REQ-7.1: visited identity must remain in My Recently Viewed after favoriting\n\n0 !== 1\n"
+    },
+    {
+      "id": "T16-02",
+      "name": "Shelf editor has no related-book editing facility",
+      "status": "FAIL",
+      "evidence": {
+        "controls": [
+          {
+            "tag": "INPUT",
+            "type": null,
+            "label": "Name"
+          },
+          {
+            "tag": "TEXTAREA",
+            "type": null,
+            "label": "Description"
+          },
+          {
+            "tag": "INPUT",
+            "type": null,
+            "label": "Tags"
+          },
+          {
+            "tag": "BUTTON",
+            "type": "button",
+            "label": "Cancel"
+          },
+          {
+            "tag": "BUTTON",
+            "type": "submit",
+            "label": "Save Shelf"
+          }
+        ],
+        "main": "Edit Shelf\nName\nDescription\nTags\nCancel\nSave Shelf"
+      },
+      "failure": "REQ-4.5: shelf editor must support editing related books"
+    },
+    {
+      "id": "T16-03",
+      "name": "Book description has no rich-text editing facility",
+      "status": "FAIL",
+      "evidence": {
+        "createControls": [
+          {
+            "tag": "INPUT",
+            "type": null,
+            "label": "Name"
+          },
+          {
+            "tag": "TEXTAREA",
+            "type": null,
+            "label": "Description"
+          },
+          {
+            "tag": "INPUT",
+            "type": null,
+            "label": "Tags"
+          },
+          {
+            "tag": "BUTTON",
+            "type": "button",
+            "label": "Cancel"
+          },
+          {
+            "tag": "BUTTON",
+            "type": "submit",
+            "label": "Save Book"
+          }
+        ],
+        "createMain": "Create New Book\nName\nDescription\nTags\nCancel\nSave Book",
+        "editControls": [
+          {
+            "tag": "INPUT",
+            "type": null,
+            "label": "Name"
+          },
+          {
+            "tag": "TEXTAREA",
+            "type": null,
+            "label": "Description"
+          },
+          {
+            "tag": "INPUT",
+            "type": null,
+            "label": "Tags"
+          },
+          {
+            "tag": "BUTTON",
+            "type": "button",
+            "label": "Cancel"
+          },
+          {
+            "tag": "BUTTON",
+            "type": "submit",
+            "label": "Save Book"
+          }
+        ],
+        "contentEditableCount": 0
+      },
+      "failure": "REQ-5.3/5.4: description must support rich text"
+    },
+    {
+      "id": "T16-04",
+      "name": "Book forms have no optional cover facility",
+      "status": "FAIL",
+      "evidence": {
+        "createControls": [
+          {
+            "tag": "INPUT",
+            "type": null,
+            "label": "Name"
+          },
+          {
+            "tag": "TEXTAREA",
+            "type": null,
+            "label": "Description"
+          },
+          {
+            "tag": "INPUT",
+            "type": null,
+            "label": "Tags"
+          },
+          {
+            "tag": "BUTTON",
+            "type": "button",
+            "label": "Cancel"
+          },
+          {
+            "tag": "BUTTON",
+            "type": "submit",
+            "label": "Save Book"
+          }
+        ],
+        "createMain": "Create New Book\nName\nDescription\nTags\nCancel\nSave Book",
+        "editControls": [
+          {
+            "tag": "INPUT",
+            "type": null,
+            "label": "Name"
+          },
+          {
+            "tag": "TEXTAREA",
+            "type": null,
+            "label": "Description"
+          },
+          {
+            "tag": "INPUT",
+            "type": null,
+            "label": "Tags"
+          },
+          {
+            "tag": "BUTTON",
+            "type": "button",
+            "label": "Cancel"
+          },
+          {
+            "tag": "BUTTON",
+            "type": "submit",
+            "label": "Save Book"
+          }
+        ],
+        "contentEditableCount": 0
+      },
+      "failure": "REQ-5.3/5.4: optional cover must be supported"
+    },
+    {
+      "id": "T16-05",
+      "name": "Book forms have no default page template facility",
+      "status": "FAIL",
+      "evidence": {
+        "createControls": [
+          {
+            "tag": "INPUT",
+            "type": null,
+            "label": "Name"
+          },
+          {
+            "tag": "TEXTAREA",
+            "type": null,
+            "label": "Description"
+          },
+          {
+            "tag": "INPUT",
+            "type": null,
+            "label": "Tags"
+          },
+          {
+            "tag": "BUTTON",
+            "type": "button",
+            "label": "Cancel"
+          },
+          {
+            "tag": "BUTTON",
+            "type": "submit",
+            "label": "Save Book"
+          }
+        ],
+        "createMain": "Create New Book\nName\nDescription\nTags\nCancel\nSave Book",
+        "editControls": [
+          {
+            "tag": "INPUT",
+            "type": null,
+            "label": "Name"
+          },
+          {
+            "tag": "TEXTAREA",
+            "type": null,
+            "label": "Description"
+          },
+          {
+            "tag": "INPUT",
+            "type": null,
+            "label": "Tags"
+          },
+          {
+            "tag": "BUTTON",
+            "type": "button",
+            "label": "Cancel"
+          },
+          {
+            "tag": "BUTTON",
+            "type": "submit",
+            "label": "Save Book"
+          }
+        ],
+        "contentEditableCount": 0
+      },
+      "failure": "REQ-5.3/5.4: default page template must be selectable"
+    },
+    {
+      "id": "T16-06",
+      "name": "Authenticated dashboard omits Recent Activity",
+      "status": "FAIL",
+      "evidence": {
+        "main": "My Recent Drafts\n\nYour recent drafts are empty\n\nMy Recently Viewed\nT16 Activity Book\nMy Most Viewed Favorites\nT16 Recent Favorite\nRecently Updated Pages\nT16 Activity Page",
+        "regions": [
+          "My Recent Drafts",
+          "My Recently Viewed",
+          "My Most Viewed Favorites",
+          "Recently Updated Pages"
+        ]
+      },
+      "failure": "REQ-3/3.1 and reference image: Recent Activity must appear"
+    },
+    {
+      "id": "T16-07",
+      "name": "Authenticated dashboard omits its display controls",
+      "status": "FAIL",
+      "evidence": {
+        "main": "My Recent Drafts\n\nYour recent drafts are empty\n\nMy Recently Viewed\nT16 Activity Book\nMy Most Viewed Favorites\nT16 Recent Favorite\nRecently Updated Pages\nT16 Activity Page",
+        "actions": [
+          {
+            "tag": "BUTTON",
+            "label": "T16 Activity Book"
+          },
+          {
+            "tag": "BUTTON",
+            "label": "T16 Recent Favorite"
+          },
+          {
+            "tag": "BUTTON",
+            "label": "T16 Activity Page"
+          }
+        ],
+        "toggleDetails": false,
+        "darkMode": false
+      },
+      "failure": "REQ-3.1 and reference image: dashboard display controls Toggle Details and Dark Mode must be available"
+    },
+    {
+      "id": "T16-08",
+      "name": "History navigation between drafts keeps the previous draft editor values",
+      "status": "FAIL",
+      "evidence": {
+        "targetPath": "/pages/2",
+        "savedDraft": {
+          "title": "T16 Draft A",
+          "body": "Original content of draft A"
+        },
+        "editor": {
+          "title": "T16 Draft B",
+          "body": "Original content of draft B"
+        },
+        "afterReload": {
+          "title": "T16 Draft A",
+          "body": "Original content of draft A"
+        }
+      },
+      "failure": "REQ-6.1: reopening draft A through browser history must display draft A, not draft B\n+ actual - expected\n\n+ 'T16 Draft B'\n- 'T16 Draft A'\n             ^\n"
+    }
+  ]
+}
